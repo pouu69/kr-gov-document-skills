@@ -1,0 +1,15 @@
+# Output files
+*.docx
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Packaging
+*.skill
+*.zip
