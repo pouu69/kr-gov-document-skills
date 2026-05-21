@@ -1,5 +1,5 @@
 ---
-name: korean-gov-doc
+name: kr-gov-doc
 description: >
   한국 공공기관(정부·지자체·진흥원 등)이 사용하는 정형화된 업무 문서를
   포맷(디자인)과 내용 구조(문체·논리 흐름) 모두 정확하게 재현하여 DOCX 파일로 생성하는 스킬.

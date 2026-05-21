@@ -7,16 +7,16 @@
 
 ## 스크린샷
 
-| kr-gov-md — Markdown 출력| korean-gov-doc — DOCX 출력        |
-|------------------|---------------------------------|
-| ![korean-gov-md 결과물](./screenshots/md_1.png)|![korean-gov-doc 결과물](./screenshots/docs_2.png)|
+| kr-gov-md — Markdown 출력| kr-gov-doc — DOCX 출력                        |
+|------------------|---------------------------------------------|
+| ![korean-gov-md 결과물](./screenshots/md_1.png)| ![kr-gov-doc 결과물](./screenshots/docs_1.png) |
 
 ## 스킬 목록
 
 | 스킬 | 출력 형식 | 의존성 | 주요 용도 |
 |------|----------|--------|----------|
 | [kr-gov-md](./skills/kr-gov-md/) | `.md` | 없음 | GitHub · Notion · VS Code |
-| [korean-gov-doc](./skills/korean-gov-doc/) | `.docx` | Node.js + npm docx | 공식 문서 제출 · 인쇄 |
+| [kr-gov-doc](./skills/kr-gov-doc/) | `.docx` | Node.js + npm docx | 공식 문서 제출 · 인쇄 |
 
 ## 특징
 
@@ -31,29 +31,29 @@
 
 ```bash
 # Markdown 버전
-/plugin install kr-gov-md@[유저명]/kr-gov-skills
+/plugin install kr-gov-md@pouu69/kr-gov-skills
 
 # DOCX 버전
-/plugin install korean-gov-doc@[유저명]/kr-gov-skills
+/plugin install kr-gov-doc@pouu69/kr-gov-skills
 ```
 
 ### 수동 설치
 
 ```bash
-git clone https://github.com/[유저명]/kr-gov-skills.git
+git clone https://github.com/pouu69/kr-gov-skills.git
 
 # 현재 프로젝트에만 적용
 cp -r kr-gov-skills/skills/kr-gov-md      .claude/skills/
-cp -r kr-gov-skills/skills/korean-gov-doc  .claude/skills/
+cp -r kr-gov-skills/skills/kr-gov-doc  .claude/skills/
 
 # 내 모든 프로젝트에 적용
 cp -r kr-gov-skills/skills/kr-gov-md      ~/.claude/skills/
-cp -r kr-gov-skills/skills/korean-gov-doc  ~/.claude/skills/
+cp -r kr-gov-skills/skills/kr-gov-doc  ~/.claude/skills/
 ```
 
 ### DOCX 버전 추가 의존성
 
-`korean-gov-doc` 스킬은 Node.js와 docx 패키지가 필요합니다.
+`kr-gov-doc` 스킬은 Node.js와 docx 패키지가 필요합니다.
 
 ```bash
 # Node.js 설치: https://nodejs.org
@@ -75,7 +75,7 @@ node -e "require('docx'); console.log('OK')"
 "사업계획서를 공공기관 양식으로 작성해줘"
 ```
 
-### korean-gov-doc
+### kr-gov-doc
 
 ```
 "공공기관 문서 포맷으로 Word 파일 만들어줘"
@@ -119,7 +119,7 @@ kr-gov-skills/
     │   └── references/
     │       ├── markdown-guide.md     ← Markdown 변환 규칙 및 헬퍼 함수
     │       └── content-patterns.md  ← 공공기관 문서 내용 작성 패턴
-    └── korean-gov-doc/         ← DOCX 버전
+    └── kr-gov-doc/         ← DOCX 버전
         ├── README.md
         ├── SKILL.md
         └── references/

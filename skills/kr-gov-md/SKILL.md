@@ -2,7 +2,7 @@
 name: kr-gov-md
 description: >
   한국 공공기관이 사용하는 정형화된 업무 문서를 포맷과 내용 구조 모두 정확하게 재현하여
-  Markdown(.md) 파일로 생성하는 스킬. korean-gov-doc의 Markdown 버전.
+  Markdown(.md) 파일로 생성하는 스킬. kr-gov-doc의 Markdown 버전.
   다음 상황에서 반드시 이 스킬을 사용하라:
   - "공공기관 문서 형식으로 Markdown 만들어줘"
   - "정부 문서 스타일 md 파일로"
