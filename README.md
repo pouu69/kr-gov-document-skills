@@ -5,24 +5,11 @@
 공공기관(정부·지자체·진흥원 등)이 사용하는 정형화된 문서의 **포맷**과 **문체**를 학습하여,
 어떤 주제의 내용이든 공공기관 문서 형식으로 변환·생성합니다.
 
----
-
 ## 스크린샷
 
-### kr-gov-md — Markdown 출력
-
-
-| Sample_1                                    |
-|-----------------------------------|
-| ![korean-gov-md 결과물](./screenshots/md_1.png)|
-
-### korean-gov-doc — DOCX 출력
-
-|Sample_1|Sample_2|
-|----|----|
-|![korean-gov-doc 결과물](./screenshots/docs_2.png)|![kr-gov-md 결과물](./screenshots/docs_1.png)|
-
----
+| kr-gov-md — Markdown 출력| korean-gov-doc — DOCX 출력        |
+|------------------|---------------------------------|
+| ![korean-gov-md 결과물](./screenshots/md_1.png)|![korean-gov-doc 결과물](./screenshots/docs_2.png)|
 
 ## 스킬 목록
 
@@ -31,16 +18,12 @@
 | [kr-gov-md](./skills/kr-gov-md/) | `.md` | 없음 | GitHub · Notion · VS Code |
 | [korean-gov-doc](./skills/korean-gov-doc/) | `.docx` | Node.js + npm docx | 공식 문서 제출 · 인쇄 |
 
----
-
 ## 특징
 
 - **포맷 재현** — 섹션 번호 박스, □ 소제목, ※ 박스, 표 헤더 등 공공기관 문서 시각 구조 재현
 - **문체 준수** — 명사형 종결, `(키워드)` 굵게, ☞ 전환 표현 등 공공기관 문체 자동 적용
 - **논리 흐름** — 근거→현황→체계→개선 섹션 구조, 이슈/기존/변경 패턴 적용
 - **범용성** — 특정 도메인에 종속되지 않고 어떤 주제든 적용 가능
-
----
 
 ## 설치
 
@@ -80,8 +63,6 @@ npm install -g docx
 node -e "require('docx'); console.log('OK')"
 ```
 
----
-
 ## 사용법
 
 설치 후 Claude에게 자연어로 요청합니다.
@@ -100,8 +81,6 @@ node -e "require('docx'); console.log('OK')"
 "공공기관 문서 포맷으로 Word 파일 만들어줘"
 "이 보고서를 정부 문서 스타일 docx로 변환해줘"
 ```
-
----
 
 ## 문서 구조 패턴
 
@@ -123,8 +102,6 @@ node -e "require('docx'); console.log('OK')"
 > ※ 예1) '26년 N개 세부과제 ☞ '27년 M개 핵심과제 구성(선택·집중)
 > ※ 예2) '26년 해외 운영·출장 ☞ '27년 국내 전시로 전환
 ```
-
----
 
 ## 파일 구조
 
@@ -152,8 +129,6 @@ kr-gov-skills/
 
 > `content-patterns.md`는 두 스킬이 공유하는 동일한 내용 작성 패턴입니다.
 
----
-
 ## 기여
 
 PR과 이슈 환영합니다.
@@ -163,8 +138,6 @@ PR과 이슈 환영합니다.
 3. 변경사항 커밋 (`git commit -m 'feat: 새기능 추가'`)
 4. 브랜치 Push (`git push origin feat/새기능`)
 5. Pull Request 생성
-
----
 
 ## 라이선스
 
